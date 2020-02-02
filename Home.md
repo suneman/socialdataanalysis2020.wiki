@@ -8,4 +8,5 @@ The class is taught flipped classroom style, where the the lecture and homework 
 **Exercises**
 
 * [Week 1: Introduction](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2020/blob/master/lectures/Week1.ipynb). This week is all about getting started: Installing python, learning about Jupyter notebooks, and making sure that you're a relatively skilled python programmer. You can also see the file here on [github](https://github.com/suneman/socialdataanalysis2020/blob/master/lectures/Week1.ipynb), but the videos won't display properly.
-  - Reading: [This `pandas` Tutorial](https://pandas.pydata.org/pandas-docs/stable/getting_started/10min.html#min). Just work through the examples in your own Jupyter Notebook.
+  - Reading I: [This `pandas` Tutorial](https://pandas.pydata.org/pandas-docs/stable/getting_started/10min.html#min). Just work through the examples in your own Jupyter Notebook.
+  - Reading II: We'll be looking into crime patterns. Take a look at [this article](https://www.sciencemag.org/news/2016/09/can-predictive-policing-prevent-crime-it-happens) from Science Magazine to get a bit deeper sense of the topic.
