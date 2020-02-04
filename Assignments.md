@@ -42,7 +42,7 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 * Try to control the length of your notebook. While grading, we look at how you prioritize material and express yourself clearly and succinctly.
 * Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
 * Do not solve all exercises in a single code cell. Split your code according to the questions
-* The notebook is designed to contain your code, so _do_ include it. But do keep it short & neat (minimize long outputs, etc)
-* Format your plots properly. Axes must be labeled, make sure there's text explaining the figure, use `%matplotlib inline`, etc.
+* The notebook is designed to contain your code, so **do** include it. But do keep it short & neat (minimize long outputs, etc)
+* Format your plots properly. Axes must be labeled, make sure there's text explaining the figure, etc.
 * Make sure that you use references when they're needed and follow academic standards.
 * Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc) - if you make an observation, support it with data.
