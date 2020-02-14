@@ -13,3 +13,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * [Week 2: Let the data science begin](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2020/blob/master/lectures/Week2.ipynb). Ok. So now everyone's up to speed with Python and Pandas. This week, we'll start doing more analyses of the data that we downloaded last week. You'll learn that just calculating simple distributions (and conditional distributions) can teach you A LOT about a dataset. But that's not it. We'll also get creative with plotting GPS data. (And as a little bonus, we'll also play with some traditional dataviz examples.) So LOTS to do today. No time for reading :)
   - Reading: No reading this week. Just fun with coding.
+
+* [Week 3: Plotting single variable data](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2020/blob/master/lectures/Week3.ipynb). This week we start with lectures - learn something about data visualization from my lectures. We'll also start reading independently and learn about the many different ways you can visualize just a single variable
+  - Reading: *Data Analysis with Open Source Tools*. Chapter 2 (you can get the text [here](https://cn.inside.dtu.dk/cnnet/filesharing/download/f79eb11c-2ecc-449a-94e5-4d13b5792986)). 
