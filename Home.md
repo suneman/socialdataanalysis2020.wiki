@@ -4,6 +4,9 @@ Welcome to the wiki for the course [_Social data analysis and visualization_ (02
 
 The class is taught flipped classroom style, where the the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the first lecture to learn more.
 
+**Assignments**
+* Assignment 1 is available [here](https://github.com/suneman/socialdataanalysis2020/blob/master/assignments/Assignment1.ipynb). For due-date, etc see [important dates](https://github.com/suneman/socialdataanalysis2020/wiki/Important-dates) or the assignment itself.
+
 
 **Exercises**
 
