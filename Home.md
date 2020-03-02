@@ -25,5 +25,5 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - Reading II (Optional) There are also some nice tricks in *Spatial Visualizations and Analysis in Python with Folium*. Read it here if you'd like, otherwise it should be safe to skip: https://towardsdatascience.com/data-101s-spatial-visualizations-and-analysis-in-python-with-folium-39730da2adf
 
 
-* [Week 5: More plotting, linear regression](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2020/blob/master/lectures/Week5.ipynb). This lecture features more lecturing (and a cool bonus video). Then we get into exploring data with two variables, something which we'll read about (see blow). Then we do logarithmic plots and have lots of fun with linear regression and $R^2$.
+* [Week 5: More plotting, linear regression](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2020/blob/master/lectures/Week5.ipynb). This lecture features more lecturing (and a cool bonus video). Then we get into exploring data with two variables, something which we'll read about (see blow). Then we do logarithmic plots and have lots of fun with linear regression and the associated math.
   - Reading: [DAOST Chapter 3](https://cn.inside.dtu.dk/cnnet/filesharing/download/3e8a79e2-e0e6-4a76-bc56-304c906c166d)
