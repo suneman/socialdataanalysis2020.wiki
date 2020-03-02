@@ -23,3 +23,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 * [Week 4: Heatmaps and data errors](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2020/blob/master/lectures/Week4.ipynb). GeoSpatial data is a very important category, so this week we dig deeper with options for visualizing that data-type. Including strategies for making little movies. We also have a small exercise to talk about errors in the data which draws on some of the work we've done in previous weeks. I hope you enjoy todays relatively light load.
   - Reading I. Read through the following tutorial *How to: Folium for maps, heatmaps & time data*. Get it here: https://www.kaggle.com/daveianhickey/how-to-folium-for-maps-heatmaps-time-data
   - Reading II (Optional) There are also some nice tricks in *Spatial Visualizations and Analysis in Python with Folium*. Read it here if you'd like, otherwise it should be safe to skip: https://towardsdatascience.com/data-101s-spatial-visualizations-and-analysis-in-python-with-folium-39730da2adf
+
+
+* [Week 5: More plotting, linear regression](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2020/blob/master/lectures/Week5.ipynb). This lecture features more lecturing (and a cool bonus video). Then we get into exploring data with two variables, something which we'll read about (see blow). Then we do logarithmic plots and have lots of fun with linear regression and $R^2$.
+  - Reading: [DAOST Chapter 3](https://cn.inside.dtu.dk/cnnet/filesharing/download/3e8a79e2-e0e6-4a76-bc56-304c906c166d)
