@@ -27,3 +27,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * [Week 5: More plotting, linear regression](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2020/blob/master/lectures/Week5.ipynb). This lecture features more lecturing (and a cool bonus video). Then we get into exploring data with two variables, something which we'll read about (see blow). Then we do logarithmic plots and have lots of fun with linear regression and the associated math.
   - Reading: [DAOST Chapter 3](https://cn.inside.dtu.dk/cnnet/filesharing/download/3e8a79e2-e0e6-4a76-bc56-304c906c166d)
+
+* [Week 6: Whirlwind intro to machine learning](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2020/blob/master/lectures/Week6.ipynb). Today we catch everyone up on machine learning. That means a lot of material to get through, lots of videos, lots of reading, lots of exercises. But it will pay in terms of skills to analyze data and create amazing data visualizations. Here's the structure: We will learn about machine learning in general. Then we will play with `sklearn`, then we will learn the about KNN and solve a KNN exercise. Finally we will work with decision trees and solve a decision tree exercise. Then we will rest.
+  - Reading: *Data Science from Scratch* chapter 11,12,17. (links to text in the notebook)
+  - Reading: A [fantastic visual explanation](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) of decision trees.
