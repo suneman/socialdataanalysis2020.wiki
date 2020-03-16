@@ -32,4 +32,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - Reading: *Data Science from Scratch* chapter 11,12,17. (links to text in the notebook)
   - Reading: A [fantastic visual explanation](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) of decision trees.
 
+* [Week 7: More machine learning ... and movies](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2020/blob/master/lectures/Week7.ipynb). Today we continue working with machine learning. The purpose of our exercises to day is to show you that amazing things can happen when we **combine data sources**. So we'll add weather data to our crime dataset for new insights. On the reading and video front, we'll prep for next week when we finish off by looking into explanatory data visualization.
+  - Reading. Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3.
+
 
