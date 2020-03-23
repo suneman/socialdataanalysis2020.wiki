@@ -30,7 +30,7 @@ For inspiration for what to do with data like this, I recommend you sit down and
 ### Option 2: COVID-19 data
 We're all thinking about it. Corona virus. There is lots of open data about it. Your visualizations might help the world. So ***of course*** you can also work on any aspect of data associated with COVID-19. And it's a natural thing to combine this with city data in many cases.
 
-#### Project Assignment A 
+## Project Assignment A 
 
 The first part of the final project is an **2 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
 
@@ -54,7 +54,7 @@ But other than that, there are no constraints. And we do appreciate funny/invent
 > 
 
 
-#### Project Assignment B
+## Project Assignment B
 
 The deliverables for the Final project are
 
