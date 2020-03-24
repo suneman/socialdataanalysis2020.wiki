@@ -9,8 +9,7 @@ Watch a video overview of the project here
 
 [![Video](https://img.youtube.com/vi/cynJeZN9vvM/0.jpg)](https://www.youtube.com/watch?v=cynJeZN9vvM)
 
-
-This year there are two options
+Now let's get down to business with more details in writing. This year there are two options
 
 ### Option 1: City Data
 
