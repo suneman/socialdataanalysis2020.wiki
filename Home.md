@@ -6,7 +6,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Assignments**
 * Assignment 1 is available [here](https://github.com/suneman/socialdataanalysis2020/blob/master/assignments/Assignment1.ipynb). For due-date, etc see [important dates](https://github.com/suneman/socialdataanalysis2020/wiki/Important-dates) or the assignment itself.
-
+* Assignment 2 is available [here](https://github.com/suneman/socialdataanalysis2020/blob/master/assignments/Assignment2.ipynb). For due-date, etc see [important dates](https://github.com/suneman/socialdataanalysis2020/wiki/Important-dates) or the assignment itself.
 
 **Exercises**
 
