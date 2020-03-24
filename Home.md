@@ -36,6 +36,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - Reading. Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3.
 
 
-* [Week 8: Interactive visualizations with Bokeh](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2020/master/lectures/Week8.ipynb). Today more tools for explanatory data visualization. We read more about narrative data visualization and create at two interactive data visualizations using Bokeh.
+* [Week 8: Interactive visualizations with Bokeh](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2020/blob/master/lectures/Week8.ipynb). Today more tools for explanatory data visualization. We read more about narrative data visualization and create at two interactive data visualizations using Bokeh.
   - Reading. Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 4-5.
 
